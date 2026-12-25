@@ -1,0 +1,11 @@
+{
+  "volumes": [
+    "dragonfly-game",
+    "dragonfly-game-2",
+    "dragonfly-game-3"
+  ],
+  "active": "dragonfly-game",
+  "next": "dragonfly-game-2",
+  "after_next": "dragonfly-game-3",
+  "limit_bytes": 1000000000
+}

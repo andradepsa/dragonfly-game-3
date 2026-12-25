@@ -1,0 +1,12 @@
+{
+  "project": "Dragonfly Game",
+  "discipline": "Game",
+  "volume": 3,
+  "repository": "dragonfly-game-3",
+  "previous_volume": "dragonfly-game-2",
+  "active_until_full": "dragonfly-game",
+  "next_volume": "dragonfly-game-2",
+  "after_next_volume": "dragonfly-game-3",
+  "central_source": "andradepsa/dragonfly",
+  "limit_bytes": 1000000000
+}
